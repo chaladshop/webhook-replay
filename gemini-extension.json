@@ -1,0 +1,15 @@
+{
+  "name": "webhook-replay",
+  "version": "0.1.0",
+  "description": "Local-First Stripe, GitHub & HMAC Webhook Signature Signer, Verifier & Replay CLI + stdio MCP Server",
+  "contextFileName": "skills/webhook-replay/SKILL.md",
+  "mcpServers": {
+    "webhook-replay": {
+      "command": "python3",
+      "args": [
+        "webhook_replay.py",
+        "mcp"
+      ]
+    }
+  }
+}

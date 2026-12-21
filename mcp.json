@@ -1,0 +1,12 @@
+{
+  "mcpServers": {
+    "webhook-replay": {
+      "command": "python3",
+      "args": [
+        "webhook_replay.py",
+        "mcp"
+      ],
+      "env": {}
+    }
+  }
+}

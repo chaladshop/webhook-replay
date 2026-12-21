@@ -1,0 +1,9 @@
+{
+  "name": "webhook-replay",
+  "version": "0.1.0",
+  "description": "Local-First Stripe, GitHub & HMAC Webhook Signature Signer, Verifier & Replay CLI + stdio MCP Server",
+  "license": "MIT",
+  "skills": [
+    "./skills/webhook-replay"
+  ]
+}
