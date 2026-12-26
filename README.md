@@ -1,5 +1,9 @@
 # webhook-replay
 
+[![webhook-replay 28s HD demo](https://www.chaladshop.store/demos/media/demo-webhook-replay.gif)](https://www.chaladshop.store/demos/media/demo-webhook-replay.mp4)
+
+> **[Watch the 28-second 1280×720 HD demo (MP4) ↗](https://www.chaladshop.store/demos/media/demo-webhook-replay.mp4)** · **[Storefront](https://www.chaladshop.store)** · **[Live Hosted MCP](https://www.chaladshop.store/mcp)**
+
 **Local-First Stripe, GitHub & HMAC Webhook Signature Signer, Verifier & Replay CLI + stdio MCP Server**
 
 Sign, verify, and deterministically replay Stripe, GitHub, and generic HMAC-SHA256 webhooks against local or staging endpoints with zero third-party dependencies or tunnels.
